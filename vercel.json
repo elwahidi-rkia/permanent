@@ -1,11 +1,17 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/index.py" },
-    { "source": "/comments", "destination": "/api/index.py" },
-    { "source": "/comments/(.*)", "destination": "/api/index.py" },
-    { "source": "/stats", "destination": "/api/index.py" },
-    { "source": "/health", "destination": "/api/index.py" },
-    { "source": "/((?!assets/|.*\\..*).*)", "destination": "/index.html" }
+    { "source": "/avis", "destination": "/index.html" },
+    { "source": "/avis/", "destination": "/index.html" },
+    { "source": "/a-propos", "destination": "/index.html" },
+    { "source": "/a-propos/", "destination": "/index.html" },
+    { "source": "/faq", "destination": "/index.html" },
+    { "source": "/faq/", "destination": "/index.html" },
+    { "source": "/contact", "destination": "/index.html" },
+    { "source": "/contact/", "destination": "/index.html" },
+    { "source": "/connexion", "destination": "/index.html" },
+    { "source": "/connexion/", "destination": "/index.html" },
+    { "source": "/direction", "destination": "/index.html" },
+    { "source": "/direction/", "destination": "/index.html" }
   ]
 }
